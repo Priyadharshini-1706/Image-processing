@@ -1,0 +1,69 @@
+================================================================================
+  SIMPLE WAY TO START THE SERVER - NO ERRORS
+================================================================================
+
+METHOD 1: USE THE BATCH FILE (EASIEST)
+---------------------------------------
+1. Go to: d:\Image processing
+2. Double-click: RUN.bat
+3. Wait for server to start
+4. Open browser: http://localhost:5000
+
+
+METHOD 2: COMMAND PROMPT (MANUAL)
+----------------------------------
+1. Press Windows Key + R
+2. Type: cmd
+3. Press Enter
+4. Type these commands (one at a time, press Enter after each):
+
+   cd "d:\Image processing"
+   py app.py
+
+5. Wait for: "Running on http://127.0.0.1:5000"
+6. Open browser: http://localhost:5000
+
+
+METHOD 3: FROM FILE EXPLORER
+-----------------------------
+1. Open File Explorer
+2. Navigate to: d:\Image processing
+3. Click in the address bar
+4. Type: cmd
+5. Press Enter
+6. Type: py app.py
+7. Press Enter
+8. Open browser: http://localhost:5000
+
+
+IMPORTANT:
+----------
+- Keep the command window open while using the website
+- The server must be running for the website to work
+- If you see errors, check the error message in the window
+
+
+LOGIN:
+------
+Email: admin@example.com
+Password: admin123
+
+
+TROUBLESHOOTING:
+----------------
+If "no such file or directory":
+  - Make sure you're in: d:\Image processing
+  - Check if app.py exists in that folder
+  - Try: cd "d:\Image processing" first
+
+If Python not found:
+  - Install Python from: https://www.python.org/downloads/
+  - Make sure to check "Add Python to PATH"
+
+If port 5000 is busy:
+  - Close other programs using port 5000
+  - Or edit app.py and change port=5000 to port=5001
+
+
+================================================================================
+

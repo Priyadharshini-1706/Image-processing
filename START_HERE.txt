@@ -1,0 +1,73 @@
+================================================================================
+  CLOUD-BASED IMAGE ACCESS CONTROL SYSTEM - QUICK START
+================================================================================
+
+STEP 1: INSTALL PYTHON (if not installed)
+   Download from: https://www.python.org/downloads/
+   IMPORTANT: Check "Add Python to PATH" during installation
+
+STEP 2: CREATE .env FILE
+   Create a file named ".env" in this folder with:
+   
+   SECRET_KEY=dev-secret-key-12345
+   DATABASE_URL=sqlite:///image_access.db
+   AWS_ACCESS_KEY_ID=
+   AWS_SECRET_ACCESS_KEY=
+   AWS_REGION=us-east-1
+   S3_BUCKET_NAME=
+   MAIL_SERVER=smtp.gmail.com
+   MAIL_PORT=587
+   MAIL_USE_TLS=True
+   MAIL_USERNAME=
+   MAIL_PASSWORD=
+   MAIL_DEFAULT_SENDER=
+
+STEP 3: RUN THE APPLICATION
+   
+   Option A - Easiest (Windows):
+      Double-click: run.bat
+   
+   Option B - Manual:
+      1. python -m venv venv
+      2. venv\Scripts\activate
+      3. pip install -r requirements.txt
+      4. python init_db.py
+      5. python app.py
+
+STEP 4: OPEN BROWSER
+   Go to: http://localhost:5000
+   
+   Login with:
+      Email: admin@example.com
+      Password: admin123
+
+================================================================================
+WHAT YOU'LL SEE:
+================================================================================
+
+TERMINAL OUTPUT:
+   * Serving Flask app 'app'
+   * Debug mode: on
+   * Running on http://0.0.0.0:5000
+   Press CTRL+C to quit
+
+BROWSER OUTPUT:
+   - Login page at http://localhost:5000
+   - After login: Dashboard with statistics
+   - Navigation menu: Dashboard, Images, Upload, Requests
+   - Upload page for images
+   - Images gallery
+   - Access request management
+
+================================================================================
+TO STOP THE SERVER:
+   Press Ctrl+C in the terminal
+
+================================================================================
+FOR DETAILED INSTRUCTIONS:
+   - EXECUTION_GUIDE.md (Visual guide)
+   - HOW_TO_RUN.md (Detailed steps)
+   - SETUP.md (Configuration details)
+
+================================================================================
+

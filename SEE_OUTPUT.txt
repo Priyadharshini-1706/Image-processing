@@ -1,0 +1,68 @@
+================================================================================
+  HOW TO SEE THE OUTPUT - QUICK GUIDE
+================================================================================
+
+STEP 1: START THE SERVER
+-------------------------
+Option A - Easiest:
+  1. Double-click: START_HERE.bat
+  2. Wait for: "Running on http://127.0.0.1:5000"
+  3. Keep the window open!
+
+Option B - Manual:
+  1. Open Command Prompt
+  2. Type: cd "d:\Image processing"
+  3. Type: venv\Scripts\activate
+  4. Type: py app.py
+  5. Wait for: "Running on http://127.0.0.1:5000"
+  6. Keep the window open!
+
+
+STEP 2: OPEN YOUR BROWSER
+--------------------------
+1. Open Chrome, Edge, Firefox, or any browser
+2. Type in address bar: http://localhost:5000
+3. Press Enter
+
+
+STEP 3: LOGIN
+-------------
+Email: admin@example.com
+Password: admin123
+
+
+STEP 4: EXPLORE
+---------------
+- Dashboard: See statistics and overview
+- Images: Browse accessible images
+- Upload: Upload new images
+- Requests: Manage access requests
+
+
+IMPORTANT:
+----------
+- Keep the server window open while using the website
+- Closing the window stops the server
+- The server must be running for the website to work
+
+
+TROUBLESHOOTING:
+---------------
+If "Site can't be reached":
+  - Make sure server is running (check terminal window)
+  - Try: http://127.0.0.1:5000
+  - Make sure you typed the URL correctly
+
+If server won't start:
+  - Make sure virtual environment is activated
+  - Check for error messages in terminal
+  - Make sure you're in: d:\Image processing
+
+
+TO STOP THE SERVER:
+-------------------
+Press Ctrl+C in the terminal window
+
+
+================================================================================
+
